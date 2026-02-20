@@ -1,0 +1,8 @@
+export const TESTIMONIALS = [
+  { id: 1, name: "Priya Sharma", location: "Software Engineer, Bengaluru", text: "GreenNest has been my home for the past 2 years. The staff is incredibly warm and the facilities are always top-notch. The study room has been a lifesaver during work-from-home days.", rating: 5, avatar: "P" },
+  { id: 2, name: "Rahul Mehta", location: "MBA Student, Delhi", text: "I was nervous about PG living but GreenNest completely changed my perception. The rooms are clean, the food is great, and I've made lifelong friends here.", rating: 5, avatar: "R" },
+  { id: 3, name: "Ananya Iyer", location: "Data Analyst, Hyderabad", text: "The premium suite is absolutely worth it. Having a kitchenette and my own space while being in a community environment is the best of both worlds.", rating: 4, avatar: "A" },
+  { id: 4, name: "Karan Patel", location: "CA Student, Mumbai", text: "Perfect for students! The quiet hours policy is strictly followed which helps a lot during exam season. WiFi is super fast and reliable.", rating: 5, avatar: "K" },
+  { id: 5, name: "Divya Nair", location: "UX Designer, Pune", text: "Moved in 8 months ago and I genuinely love it here. The rooftop is my favourite spot — great for sunsets and weekend hangouts with fellow residents.", rating: 4, avatar: "D" },
+  { id: 6, name: "Aditya Singh", location: "IIT Graduate Student", text: "Great value for money. The maintenance team is always prompt and the overall cleanliness standard is excellent. Would highly recommend!", rating: 5, avatar: "A" },
+];
